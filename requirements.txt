@@ -1,0 +1,17 @@
+langgraph
+langchain-openai
+langchain
+pydantic
+requests
+langchain-core
+pytest
+python-dotenv
+langchain
+langchain-core
+langchain-google-genai
+langgraph
+google-generativeai
+requests
+pytest
+python-dotenv
+
